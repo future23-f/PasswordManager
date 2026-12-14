@@ -1,0 +1,14 @@
+# Never commit vault data
+*.pwm
+*.pwm.bak
+*.pwm.tmp
+# Never commit browser password exports
+*.csv
+!tests/fixtures/*.csv
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.superpowers/

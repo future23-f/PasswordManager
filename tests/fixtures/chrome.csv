@@ -1,0 +1,7 @@
+name,url,username,password,note
+github.com,https://github.com/login,alice,gh-Secret1,
+My Bank,https://www.examplebank.com/,alice@example.com,"pa,ss""word",
+,https://www.news.example.org/signin,bob,n3ws,"line one, with comma
+line two ""quoted"""
+empty.example,https://empty.example/,,,
+androidapp,android://hash@com.example.app/,carol,app-pw,
