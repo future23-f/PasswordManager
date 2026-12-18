@@ -43,9 +43,9 @@ def test_create_refuses_existing(vault_path):
 
 def test_short_master_rejected(vault_path):
     with pytest.raises(WeakPasswordError):
-        Vault.create(vault_path, "short123456", kdf_n=FAST_N)  # 11 chars
+        Vault.create(vault_path, "short12", kdf_n=FAST_N)  # 7 chars
     assert not vault_path.exists()
-    Vault.create(vault_path, "x" * 12, kdf_n=FAST_N)  # 12 is enough
+    Vault.create(vault_path, "x" * 8, kdf_n=FAST_N)  # 8 is enough
 
 
 def test_wrong_password(vault_path):

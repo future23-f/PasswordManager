@@ -141,7 +141,7 @@ the app tells the user a backup exists and does not overwrite anything.
 ### GUI behaviour
 
 - **First run** (no vault file): "Create vault" screen. Master password entered
-  twice; must be at least 12 characters; a plain warning that it cannot be recovered.
+  twice; must be at least 8 characters; a plain warning that it cannot be recovered.
 - **Unlock screen:** master password field + Unlock. Key derivation runs in a
   background thread so the window doesn't freeze (~0.5 s).
 - **Main window:** search box (filters by title, username, url as you type),
@@ -222,7 +222,7 @@ Calls made by Claude (open to correction):
 - scrypt + AES-256-GCM via `cryptography`; parameters above.
 - Vault in `%USERPROFILE%\.pwmanager\`, outside the repo; `.gitignore` safety net.
 - 20 s clipboard clear, 5 min idle auto-lock, lock on minimise.
-- Minimum master password length 12.
+- Minimum master password length 8.
 - One `.bak` previous version kept.
 - No license file added; the owner picks a license when publishing.
 - Import covers both Chromium browsers and Firefox (both are simple CSVs); no manual column-mapping screen.
