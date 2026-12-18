@@ -15,7 +15,7 @@ from pathlib import Path
 from . import crypto
 from .crypto import KdfParams
 
-MIN_MASTER_LENGTH = 12
+MIN_MASTER_LENGTH = 8
 
 
 class WeakPasswordError(ValueError):

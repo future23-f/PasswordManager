@@ -16,7 +16,7 @@ pip install -r requirements.txt
 python -m pwmanager
 ```
 
-On first run you choose a master password (at least 12 characters).
+On first run you choose a master password (at least 8 characters).
 
 > **There is no password recovery.** If you forget the master password, the
 > vault cannot be opened by anyone, including you.
